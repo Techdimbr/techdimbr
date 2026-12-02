@@ -6,7 +6,39 @@
     <atom:link href="https://techdimbr.github.io/techdimbr/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 21 Nov 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Migração de servidor sem parar a operação da PME</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-02/infraestrutura-migracao-de-servidor-sem-parar-a-operacao/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-02/infraestrutura-migracao-de-servidor-sem-parar-a-operacao/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A migração de servidores legados para ambientes modernos exige planejamento arquitetural para evitar gargalos operacionais.</description>
+    </item>
+    <item>
+      <title>SHADOW IT: O risco invisível que PMEs precisam controlar urgentemente</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Ferramentas de nuvem e inteligência artificial contratadas por funcionários sem o aval da TI expõem dados corporativos confidenciais.</description>
+    </item>
+    <item>
+      <title>SEGURANÇA: Ataques assistidos por IA aceleram invasões corporativas</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Ataque rápido a um provedor comprometeu servidores em 13 minutos usando IA.</description>
+    </item>
+    <item>
+      <title>Ataque cibernético à Estapar expõe dados de cartões e documentos de clientes em base legada</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Ataque cibernético contra a Estapar comprometeu uma base de dados legada do antigo aplicativo Vaga Inteligente contendo cartões de pagamento, nomes e…</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
       <link>https://techdimbr.github.io/techdimbr/blog/2026-11-21/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Fri, 13 Nov 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>A interrupção dos serviços Microsoft afetou mais de 30 milhões de assinantes, obrigando empresas a recorrer a fax, telefone e Bluetooth para manter…</description>
-    </item>
-    <item>
-      <title>HARDENING DE SERVIDORES: Blindagem técnica para proteger os ativos críticos da sua PME</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-12/hardening-de-servidores-blindagem-tecnica-para-proteger/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-12/hardening-de-servidores-blindagem-tecnica-para-proteger/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Servidores e estações de trabalho mal configurados expõem portas, serviços desnecessários e credenciais padrão a invasões.</description>
-    </item>
-    <item>
-      <title>Shadow IT: o risco invisível que pode estar rodando na sua empresa hoje</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-12/shadow-it-o-risco-invisivel-que-pode-estar-rodando-na-sua/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-12/shadow-it-o-risco-invisivel-que-pode-estar-rodando-na-sua/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Shadow IT ocorre quando colaboradores utilizam softwares, nuvens ou dispositivos não aprovados pelo TI para realizar tarefas corporativas.</description>
-    </item>
-    <item>
-      <title>SignDrop: Nova Zero-Day no Windows concede privilégios SYSTEM a cibercriminosos</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-12/signdrop-nova-zero-day-no-windows-concede-privilegios-system/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-12/signdrop-nova-zero-day-no-windows-concede-privilegios-system/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A zero-day SignDrop permite a atacantes obter privilégios SYSTEM no Windows ao explorar uma falha na mitigação do componente CLFS.</description>
-    </item>
-    <item>
-      <title>VAZAMENTO DE DADOS: Grok expõe informações confidenciais de 35 mil aplicativos</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-12/vazamento-de-dados-grok-expoe-informacoes-confidenciais/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-12/vazamento-de-dados-grok-expoe-informacoes-confidenciais/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Mais de 35 mil aplicativos criados no Grok Build tiveram dados confidenciais expostos, incluindo informações médicas, comerciais e até da SpaceX.</description>
     </item>
   </channel>
 </rss>

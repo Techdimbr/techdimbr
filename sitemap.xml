@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdimbr.github.io/techdimbr/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://techdimbr.github.io/techdimbr/blog/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://techdimbr.github.io/techdimbr/privacidade.html</loc>
@@ -29,12 +29,40 @@
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/arquivo/2026-12/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://techdimbr.github.io/techdimbr/blog/arquivo/2026-11/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://techdimbr.github.io/techdimbr/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/infraestrutura-migracao-de-servidor-sem-parar-a-operacao/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://techdimbr.github.io/techdimbr/blog/2026-12-02/infraestrutura-migracao-de-servidor-sem-parar-a-operacao/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdimbr.github.io/techdimbr/blog/2026-11-21/</loc>
