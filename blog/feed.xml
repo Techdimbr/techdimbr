@@ -6,7 +6,39 @@
     <atom:link href="https://techdimbr.github.io/techdimbr/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-03/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-03/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos invisíveis na arquitetura de rede e servidores que comprometem a produtividade diária da sua empresa.</description>
+    </item>
+    <item>
+      <title>FIREWALL corporativo: saiba se ele está realmente configurado ou apenas ligado</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-03/firewall-corporativo-saiba-se-ele-esta-realmente-configurado/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-03/firewall-corporativo-saiba-se-ele-esta-realmente-configurado/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Muitas PMEs mantêm o firewall padrão de fábrica, o que equivale a deixar a porta da frente destrancada.</description>
+    </item>
+    <item>
+      <title>HPE CORRIGE FALHAS CRÍTICAS QUE PERMITE ACESSO TOTAL A DISPOSITIVOS</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-03/hpe-corrige-falhas-criticas-que-permite-acesso-total/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-03/hpe-corrige-falhas-criticas-que-permite-acesso-total/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Hewlett Packard Enterprise (HPE) lançou atualizações para corrigir duas falhas de segurança de gravidade máxima (nota 10.0) no Networking Central…</description>
+    </item>
+    <item>
+      <title>Criptografia pós-quântica: EUA descartam risco imediato apontado por IA</title>
+      <link>https://techdimbr.github.io/techdimbr/blog/2026-12-03/criptografia-pos-quantica-eua-descartam-risco-imediato/</link>
+      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-12-03/criptografia-pos-quantica-eua-descartam-risco-imediato/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>O governo dos EUA afirmou que uma descoberta da Anthropic sobre fragilidades em criptografias pós-quânticas não é uma ameaça imediata.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Migração de servidor sem parar a operação da PME</title>
       <link>https://techdimbr.github.io/techdimbr/blog/2026-12-02/infraestrutura-migracao-de-servidor-sem-parar-a-operacao/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sat, 14 Nov 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>O MEC homologou diretrizes para o uso responsável de IA na educação, estabelecendo regras claras para escolas, universidades e empresas de plataformas…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Construa uma base de redes sólida para a sua PME</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-13/infraestrutura-construa-uma-base-de-redes-solida-para-a-sua/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-13/infraestrutura-construa-uma-base-de-redes-solida-para-a-sua/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Redes instáveis e gargalos de hardware reduzem a produtividade diária e geram lentidão sistêmica nas operações da sua empresa.</description>
-    </item>
-    <item>
-      <title>Offboarding de colaboradores: como garantir a segurança após o desligamento</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-13/offboarding-de-colaboradores-como-garantir-a-seguranca-apos/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-13/offboarding-de-colaboradores-como-garantir-a-seguranca-apos/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>O offboarding estruturado revoga acessos críticos imediatamente após o desligamento de funcionários.</description>
-    </item>
-    <item>
-      <title>Check Point Gateways: Ataques PHP2Shell exploram falhas e instalam wiper em VMware ESXi</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-13/check-point-gateways-ataques-php2shell-exploram-falhas/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-13/check-point-gateways-ataques-php2shell-exploram-falhas/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Ataques recentes exploraram vulnerabilidades PHP2Shell (CVE-2026-109618, CVE-2026-109619) em gateways Check Point, instalando um wiper destrutivo em…</description>
-    </item>
-    <item>
-      <title>APAGÃO MICROSOFT: Falha global força empresas a usar fax e telefone</title>
-      <link>https://techdimbr.github.io/techdimbr/blog/2026-11-13/apagao-microsoft-falha-global-forca-empresas-a-usar-fax/</link>
-      <guid isPermaLink="true">https://techdimbr.github.io/techdimbr/blog/2026-11-13/apagao-microsoft-falha-global-forca-empresas-a-usar-fax/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A interrupção dos serviços Microsoft afetou mais de 30 milhões de assinantes, obrigando empresas a recorrer a fax, telefone e Bluetooth para manter…</description>
     </item>
   </channel>
 </rss>
